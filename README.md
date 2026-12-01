@@ -571,7 +571,7 @@ Every package is an editable folder and can also be packed as a deterministic `.
 
 ## Star History
 
-<a href="https://github.com/amajorai/ryu-marketplace/stargazers">
+<a href="https://github.com/ryuhq/ryu-marketplace/stargazers">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/shieldcn/star-chart-dark.svg" />
     <img alt="Star history" src="./.github/shieldcn/star-chart-light.svg" />
